@@ -6,6 +6,7 @@
 
 **Current Version: 7.0 Full Release** -- _last updated April 22, 2014_
 
+[Trunk code](https://github.com/verilog-to-routing/vtr-verilog-to-routing) (less stable, active development) 
 Quick Links to Buildbot Site of Current Trunk  [Buildbot](http://islanders.eecg.utoronto.ca:8080)  [Build Waterfall](http://islanders.eecg.utoronto.ca:8080/waterfall)    [QoR Plots](http://islanders.eecg.utoronto.ca:8080/qor_basic.html)
 
 ## Introduction ##

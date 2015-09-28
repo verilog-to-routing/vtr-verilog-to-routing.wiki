@@ -11,7 +11,7 @@ There is no single executable for the entire flow.  Instead, scripts are provide
 
 
 ## Running a Single Benchmark ##
-The [run\_vtr\_flow.pl](Run_VTR_Flow.md) script is provided to execute the VTR flow for a single benchmark and architecture (note that in the following `<vtr>` means the directory in which you placed the VTR source code):
+The [run\_vtr\_flow.pl](../Run_VTR_Flow) script is provided to execute the VTR flow for a single benchmark and architecture (note that in the following `<vtr>` means the directory in which you placed the VTR source code):
 
 ```
 

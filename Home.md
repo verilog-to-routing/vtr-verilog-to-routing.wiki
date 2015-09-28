@@ -39,13 +39,13 @@ The full VTR release may be downloaded [here](http://www.eecg.utoronto.ca/vtr/te
 
 ### [Download VTR 7.0 Release](http://www.eecg.utoronto.ca/vtr/terms.html) ###
 
-### [Installing VTR](InstallingVTR.md) ###
+### [Installing VTR](../InstallingVTR) ###
 
-### [Tutorials on Running VTR](RunningVTR.md) ###
+### [Tutorials on Running VTR](../RunningVTR) ###
 
-### [Frequently Asked Questions](FAQ.md) ###
+### [Frequently Asked Questions](../FAQ) ###
 
-### [Wiki Table of Contents](TOC.md) ###
+### [Wiki Table of Contents](../TOC) ###
 
 ## Additional Information ##
 

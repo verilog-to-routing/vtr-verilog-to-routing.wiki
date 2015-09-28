@@ -51,11 +51,11 @@ parse_file=vpr_standard.txt
 
 **arch\_list\_add**: Name of an architecture XML file.  Use multiple lines to add multiple architectures.
 
-**parse\_file**: File used for parsing and extracting the statistics.  See [Parse Configuration Files](ParseFiles.md). (Absolute path or relative to `<vtr>/vtr_flow/parse/parse_config`)
+**parse\_file**: File used for parsing and extracting the statistics.  See [Parse Configuration Files](../ParseFiles). (Absolute path or relative to `<vtr>/vtr_flow/parse/parse_config`)
 
 ### Optional Fields ###
 **script\_path**: Script to run for each architecture/circuit combination.  The default is to use run\_vtr\_flow.pl, which runs the entire (or partial) VTR flow.  However, a user can use this option to provide their own script.  The user script will be used in place of run\_vtr\_flow.pl.  The circuit path will be provided as the first argument, and architecture path as the second argument to the user script. (Absolute path or relative to `<vtr>/vtr_flow/scripts/` or `<vtr>/vtr_flow/tasks/<task_name>/config/`)
 
-**script\_params**: Parameters to be passed to the script.  This can be used to run partial VTR flows, or to preserve intermediate files. For information on parameters to the default script see [run\_vtr\_flow.pl](Run_VTR_Flow.md).
+**script\_params**: Parameters to be passed to the script.  This can be used to run partial VTR flows, or to preserve intermediate files. For information on parameters to the default script see [run\_vtr\_flow.pl](../Run_VTR_Flow).
 
-**pass\_requirements\_file**: Path to the [Pass Requirements File](PassRequirementsFiles.md).  (Absolute path or relative to `<vtr>/vtr_flow/parse/pass_requirements/` or `<vtr>/vtr_flow/tasks/<task_name>/config/`)
+**pass\_requirements\_file**: Path to the [Pass Requirements File](../PassRequirementsFiles).  (Absolute path or relative to `<vtr>/vtr_flow/parse/pass_requirements/` or `<vtr>/vtr_flow/tasks/<task_name>/config/`)

@@ -1,6 +1,6 @@
 # Overview #
 
-This script is used to execute one or more tasks.  For more information about tasks and task execution see [Running VTR](RunningVTR.md).  See also [Creating and Modifying Tasks](CreatingTasks.md).
+This script is used to execute one or more tasks.  For more information about tasks and task execution see [Running VTR](RunningVTR.md).  See also [Creating and Modifying Tasks](../CreatingTasks).
 
 # Usage #
 The usage is:
@@ -10,6 +10,7 @@ The usage is:
 ```
 
 # Options #
+**`-s <script_params>`**: Treat the remaining command line options as parameters to forward to the VPR calling script (e.g. run_vtr_flow.pl).
 **`-p <N>`**: Perform parallel execution using N threads.  **Note**: Large benchmarks will use very large amounts of memory (several gigabytes).  Because of this, parallel execution often saturates the physical memory, requiring the use of swap memory, which will cause slower execution.  Be sure you have allocated a sufficiently large swap memory or errors may result.
 
 **`-l <task_list_file>`**: A file containing a list of tasks to execute.  Each task name should be on a separate line.

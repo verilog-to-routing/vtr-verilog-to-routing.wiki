@@ -11,7 +11,6 @@
 Quick Links to Buildbot Site of Current Trunk  [Buildbot](http://islanders.eecg.utoronto.ca:8080)  [Build Waterfall](http://islanders.eecg.utoronto.ca:8080/waterfall)    [QoR Plots](http://islanders.eecg.utoronto.ca:8080/)
 
 ## Introduction ##
-
 The Verilog-to-Routing (VTR) project is a world-wide collaborative effort among multiple research groups to provide a complete, open-source framework for conducting FPGA architecture and CAD research and development. This software flow begins with a Verilog hardware description of digital circuits, and a file describing the target hypothetical architecture, and elaborates, synthesizes, packs, places and routes the circuit, and performs timing analysis on the result.
 
 ## Motivation ##
@@ -39,13 +38,13 @@ The full VTR release may be downloaded [here](http://www.eecg.utoronto.ca/vtr/te
 
 ### [Download VTR 7.0 Release](http://www.eecg.utoronto.ca/vtr/terms.html) ###
 
-### [Installing VTR](../InstallingVTR) ###
+### [[Installing VTR|InstallingVTR]] ###
 
-### [Tutorials on Running VTR](../RunningVTR) ###
+### [[Tutorials on Running VTR|RunningVTR]] ###
 
-### [Frequently Asked Questions](../FAQ) ###
+### [[Frequently Asked Questions|FAQ]] ###
 
-### [Wiki Table of Contents](../TOC) ###
+### [[Wiki Table of Contents|TOC]] ###
 
 ## Additional Information ##
 

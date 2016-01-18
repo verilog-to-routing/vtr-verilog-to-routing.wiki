@@ -51,7 +51,7 @@ The full VTR release may be downloaded [here](http://www.eecg.utoronto.ca/vtr/te
 
 The following sites describe the different tools within this flow:
 
-  * [ODIN II](https://code.google.com/p/odin-ii/): Elaboration and synthesis tool.
+  * ODIN II: Elaboration and synthesis tool.
   * [ABC](http://www.eecs.berkeley.edu/~alanmi/abc/): Logic synthesis and FPGA technology mapping tool (the one we provide is a custom made one that includes the wiremap algorithm. The wiremap algorithm is described [here](http://portal.acm.org/citation.cfm?id=1344671.1344680)).
   * [VPR 7.0](VPR.md): An FPGA packing, placement, and routing tool.  The VPR project is maintained on site, the user manual may be downloaded here: [User Manual](http://www.eecg.utoronto.ca/vtr/docs/VPR_User_Manual_7.0.pdf)
   * Precompiled benchmarks (post-technology mapping) here along with the architecture that tbey were mapped to here.
